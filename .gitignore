@@ -1,0 +1,28 @@
+# Local runtime and packaging output
+.buildlib/
+.pyi/
+build/
+dist/
+release/
+*.spec
+*.log
+__pycache__/
+*.py[cod]
+.venv/
+.pytest_cache/
+check-*/
+# Personal data
+*.sqlite*
+*.db
+.env*
+*.key
+*.pem
+scene-*.json
+*.returned
+*.part
+# Development previews
+/*.png
+.vscode/
+.idea/
+Thumbs.db
+Desktop.ini

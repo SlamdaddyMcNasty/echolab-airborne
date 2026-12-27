@@ -1,0 +1,47 @@
+{
+  "version": 1,
+  "scenario": {
+    "flight_height": 0.3,
+    "flight_speed": 0,
+    "course": 90,
+    "waveform": "LFM chirp",
+    "width": 2,
+    "bandwidth": 6,
+    "prf": 8000,
+    "carrier": 3,
+    "rpm": 6,
+    "beam": 16,
+    "tilt": 10,
+    "vertical": 30,
+    "power": 1000,
+    "gain": 28,
+    "loss": 6,
+    "noise": -98,
+    "clutter": -135,
+    "threshold": -95,
+    "adaptive": false,
+    "margin": 15,
+    "terrain": true,
+    "seed": 42,
+    "targets": [
+      {
+        "name": "T01",
+        "east": 6,
+        "north": 0,
+        "altitude": 0.5,
+        "speed": 0,
+        "heading": 0,
+        "rcs": 15
+      },
+      {
+        "name": "T02",
+        "east": 7,
+        "north": 0,
+        "altitude": 2,
+        "speed": 0,
+        "heading": 0,
+        "rcs": 15
+      }
+    ]
+  }
+}
